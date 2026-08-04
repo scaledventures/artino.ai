@@ -142,13 +142,13 @@ export default function AboutUsPage() {
                       Patrick Perry
                     </h3>
                     <p className="text-sm md:text-base font-medium text-primary mt-1">
-                      President &amp; Co-Founder
+                      Board Member
                     </p>
                   </div>
                 </div>
                 <div className="text-sm md:text-base text-muted-foreground leading-relaxed space-y-3">
                   <p>
-                    Patrick Perry is our President and Co-Founder with 20+ years of
+                    Patrick Perry is our Board Member with 20+ years of
                     experience as a multiple venture backed go to market leader in Silicon
                     Valley and Dallas. His career spans from early stage startups to high
                     growth scaleups. He has held senior leadership roles including VP of
