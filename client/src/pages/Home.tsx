@@ -169,7 +169,7 @@ export default function Home() {
               Vision AI <span className="text-gradient">Platform</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-lg leading-relaxed">
-              Powering Intelligent <span className="text-primary font-semibold">Retail Engagement</span> at the Edge
+              Powering <span className="text-primary font-semibold">Advertising and Merchandising</span> at Stadiums, Malls, Entertainment Venues and Retail Stores
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/calendar">
@@ -223,8 +223,8 @@ export default function Home() {
               </p>
               <p className="text-base md:text-lg text-muted-foreground mb-8 leading-relaxed">
                 Transform retail advertising with our edge based AI advertising
-                platform, delivering hyper personalized, real time campaigns that
-                reach shoppers at the right moment.
+                platform, delivering hyper personalized, real-time campaigns that
+                reach shoppers at the right moment and drive conversions.
               </p>
               <Link href="/retail">
                 <a className="link-underline inline-flex items-center gap-1 text-primary font-semibold">
@@ -253,7 +253,7 @@ export default function Home() {
               <br />
               Real-Time Trust and Engagement for{" "}
               <span className="inline-block min-h-[1.2em] overflow-hidden text-primary align-middle">
-              Last Mile Advertising
+              Last Mile Advertising and Merchandising
               </span>
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
@@ -282,6 +282,17 @@ export default function Home() {
                   </div>
                 </div>
               </div>
+              <div className="flex items-center gap-3">
+                <span className="text-primary">↗</span>
+                <div>
+                  <div className="text-4xl md:text-5xl font-heading font-bold text-primary">
+                    82%
+                  </div>
+                  <div className="text-sm text-muted-foreground">
+                    Recall
+                  </div>
+                </div>
+              </div>
             </div>
             <div className="flex justify-center">
               <Link href="/calendar">
@@ -302,11 +313,11 @@ export default function Home() {
             <div className="relative z-10 w-full max-w-3xl px-4">
               <div className="bg-background/95 backdrop-blur-sm p-8 md:p-12 text-center rounded-2xl">
                 <h3 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
-                  Future of Vision AI is here
+                  The Future of Vision AI is here
                 </h3>
                 <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl mx-auto">
-                Transformative Vision AI platform designed for retail needs,
-                 delivering reliable intelligence while operating efficiently within existing infrastructure.
+                A transformative Vision AI platform designed for Retail, Sports, Entertainment, Malls and Transit venues
+                 delivering actionable intelligence while operating efficiently within existing infrastructure.
                 </p>
                 <Link href="/platform-architecture" className="inline-flex">
                   <Button

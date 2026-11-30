@@ -47,7 +47,7 @@ export default function AdTechResourcesPage() {
                 Blog
               </h2>
               <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-                Questions Retail Leaders Should Ask Before Investing in Parking Analytics
+                Questions Retail Leaders Should Ask Before Investing in Real-Time Advertising and Merchandising Kiosks or Cashierless Stores
               </p>
               <a href="/blog/adtech" className="inline-flex">
                 <Button
